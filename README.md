@@ -59,9 +59,6 @@ Before this deployment, I built Kubernetes and Kubeflow on university servers:
   **Kubeflow**, running parallel notebooks;
 - private **Tailscale** networking for SSH access to the servers from any network.
 
-While doing this I hit an upstream bug in the Kubeflow manifests (the Argo RBAC
-patch) on Kubernetes v1.35, and reported it with a fix:
-**REPLACE-WITH-LINK-TO-YOUR-ISSUE-OR-PR**
 
 The screenshots above come from the later deployment on my own GPU workstation,
 not from the university servers.
